@@ -15,7 +15,7 @@
         "@babel/preset-env": "^7.26.0",
         "@babel/preset-react": "^7.26.0",
         "async-redis": "^2.0.0",
-        "axios": "^1.19.0",
+        "axios": "^1.22.0",
         "babel-loader": "^10.1.1",
         "body-parser": "^1.18.3",
         "cookie-parser": "^1.4.3",
